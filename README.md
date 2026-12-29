@@ -19,7 +19,7 @@ Keep the details you choose from an AI conversation. Pick up where you left off 
 
    You should get **two hours per week**. The second chat can use the saved details without you pasting the conversation again.
 
-4. To bring an update back, ask the second assistant to save it.
+4. To save only when you ask in the second chat, switch that chat to Manual.
 
    > Switch to manual writing here. Save the two-hour weekly difference and add a question about whether either apartment allows pets.
 
@@ -41,11 +41,13 @@ Send the link privately. Anyone holding it can see the inviter’s display name,
 
 ## Control updates
 
-Each chat can open several contexts. Your role applies across chats. Your writing preference applies to one context in one chat.
+**Auto is the default** when an Owner or Editor first connects a context to a chat. The Owner can choose Manual or Off as an Editor’s starting mode. Viewers can only read.
 
-- **Off** is the default. Read without writing changes.
-- **Manual** lets you ask for each update.
-- **Auto** lets the assistant decide which relevant decisions to save as you talk. Your AI app may still request approval.
+- **Auto** lets your assistant save agreed decisions and completed work as you talk. Your AI app may still ask for approval.
+- **Manual** saves updates only when you ask.
+- **Off** lets you read the context without saving changes.
+
+Each chat can open several contexts. Your role applies across chats. Owners and Editors can change the writing mode for one context in one chat without affecting any other connection. Existing connections keep their current mode.
 
 Ask what changed when you return to a chat. CoContext is free to use. Your AI assistant's plan and support for remote MCP still apply.
 
